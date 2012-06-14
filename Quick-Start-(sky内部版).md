@@ -49,5 +49,5 @@ h1. "SVN地址":https://svn2.sky-mobi.com:9991/svn/sanpcharge/SRC/commonserver/t
 源代码包在mvn仓库中也有 "source": 
 
 ## 闪电狗 flash-dog
-斯凯支付中心自己开发的监控系统
+斯凯自己开发的监控系统
 测试环境地:http://charge.mo-sky.cn:10206/flash-dog/projects
