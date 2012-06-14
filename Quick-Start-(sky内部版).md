@@ -4,7 +4,7 @@
 # 集中化管理日志，查看日志的时候不需要每台服务器去申请vpn和ssh
 # 发挥mongo-db强大的"mapreduce":http://www.mongodb.org/display/DOCS/MapReduce 功能，去分析业务和用户行为
 
-h1. QuickStart
+ 1. QuickStart
 # 下载"mongodb-driver":http://github.com/mongodb/mongo-java-driver/downloads
 # 下载"log4j-mongo jar包":http://172.16.3.46:8081/nexus/index.html#nexus-search;quick~log4mongo-java
 # 修改log4j.properties文件，增加：
@@ -21,8 +21,13 @@ log4j.rootLogger=info,stdout,MongoDB
 
 这样日志就会输出到mongodb中
 
-h1. AsynMongoDbAppender
+2. AsynMongoDbAppender
 原项目提供了一个MongoDbAppender，在mongodb出现故障或者性能问题时，会影响业务系统，因此增加了一个异步的日志输出器,可以通过threadCount设置后台工作线程，默认为2个
+3. 性能监控
+打印cpu，内存，线程个数的到日志中，默认是每2分钟打印一次。如果使用了spring，只需要在spring配置中：
+ <bean id="jvmMonitor" class="org.log4mongo.contrib.JvmMonitor"/>
+
+如果没有使用spring，可以new一个对象出来。
 
 
 ## mongodb
@@ -46,4 +51,3 @@ h1. "SVN地址":https://svn2.sky-mobi.com:9991/svn/sanpcharge/SRC/commonserver/t
 ## 闪电狗 flash-dog
 斯凯支付中心自己开发的监控系统
 测试环境地:http://charge.mo-sky.cn:10206/flash-dog/projects
-
