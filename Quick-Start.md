@@ -1,6 +1,6 @@
-* 概述
+**概述 ** 
 应用通过log4j输出日志到mongodb数据库中，闪电狗定时运行脚本分析日志，生成监控曲线和告警。主要优点是不影响业务代码，只需加入几个jar包和修改log4j配置文件就能接入。
-
+## 
  1. 安装
 * 安装[mongodb](http://www.mongodb.org/downloads),解压出来，配置数据保存路径，即可运行 
 * 下载[flash-dog-server](https://github.com/flash-dog/flash-dog/downloads)
