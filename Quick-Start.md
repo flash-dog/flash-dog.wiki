@@ -13,8 +13,8 @@
  在浏览器里打开http://localhost:8080/flash-dog/projects 输入用户名：admin 密码 123456 ，你将看到一个叫闪电狗的项目，这是因为闪电狗也会监控自己，wow
 
  2. 把你自己的项目加入闪电狗
-* 从flash-dog-server文件夹lib目录下拷贝log4mongo-java ,flash-dog-api-log4j 和 mongo-java-driver-2.7.0.jar 到项目的lib库下，注意还需要log4j 1.2.15以上的版本
-* 按照flash-dog-server下面的log4j.properties修改您自己的log4j.properties配置文件
+* 从[flash-dog-api-log4j](https://github.com/flash-dog/flash-dog/downloads)下载客户端的lib库，或者从flash-dog-server文件夹lib目录下拷贝log4mongo-java ,flash-dog-api-log4j 和 mongo-java-driver 到项目的lib库下，注意还需要log4j 1.2.15以上的版本
+* 修改您自己的log4j.properties配置文件
 * 重启您的项目
 * 进入http://localhost:8080/flash-dog/projects ,新建项目，如果配置正确，你将在【日志分析】栏目中查询到您的日志，enjoy your self！
 
@@ -35,4 +35,3 @@ log4j.appender.MongoDB.hostname=172.16.3.47
 log4j.appender.MongoDB.port=27017 
 log4j.rootLogger=info,stdout,logfile,MongoDB
 </code></pre>
-
